@@ -45,3 +45,5 @@ root access, no ID documents needed, paid with Monero, Bitcoin, Litecoin, USDT, 
 ## License
 
 MIT
+
+Related: [server-install-scripts](https://github.com/phantomvps/server-install-scripts) has more tested setup scripts and ready apps for Ubuntu and Debian; guides at [phantomvps.com/blog](https://phantomvps.com/blog?ref=github).
